@@ -1,0 +1,230 @@
+
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+<title>for you</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,500&family=Caveat:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<!-- ============================================================ -->
+<!--  EDIT ZONE — change names / captions here, content is pulled  -->
+<!--  into the page by script.js from the data-* attributes below  -->
+<!-- ============================================================ -->
+<div id="content-config" hidden
+     data-her-name="[Her Name]"
+     data-your-name="[Your Name]">
+</div>
+
+<!-- progress indicator -->
+<div class="progress" aria-hidden="true">
+  <span id="progress-current">01</span>
+  <span class="progress-slash">/</span>
+  <span>06</span>
+</div>
+
+<!-- music control -->
+<button id="music-toggle" class="music-btn" aria-label="Play music">
+  <svg id="icon-play" viewBox="0 0 24 24" width="17" height="17"><path d="M8 5v14l11-7z" fill="currentColor"/></svg>
+  <svg id="icon-pause" viewBox="0 0 24 24" width="17" height="17" hidden><path d="M6 5h4v14H6zM14 5h4v14h-4z" fill="currentColor"/></svg>
+</button>
+<audio id="bg-music" src="song.mp3" loop preload="none"></audio>
+
+<main id="story">
+
+  <!-- ============================================================ -->
+  <!-- PAGE 01 — OPENING -->
+  <!-- ============================================================ -->
+  <section class="page" id="page-1" data-page="1">
+    <div class="ambient" aria-hidden="true">
+      <span class="spark s1"></span><span class="spark s2"></span><span class="spark s3"></span>
+      <span class="spark s4"></span><span class="spark s5"></span><span class="spark s6"></span>
+      <span class="spark s7"></span><span class="spark s8"></span>
+      <span class="heart-float h1">♡</span>
+      <span class="heart-float h2">♡</span>
+      <span class="heart-float h3">♡</span>
+    </div>
+    <div class="opening-inner">
+      <p class="opening-eyebrow">a small secret, just for you</p>
+      <h1 class="opening-title">Hey, birthday girl&hellip;</h1>
+      <p class="opening-sub">I made something for you.</p>
+      <button class="btn btn-primary" id="start-btn">
+        <span>Start the little journey</span>
+        <span class="arrow">→</span>
+      </button>
+      <p class="handwritten made-with-love">made with love</p>
+    </div>
+  </section>
+
+  <!-- ============================================================ -->
+  <!-- PAGE 02 — THE BEGINNING -->
+  <!-- ============================================================ -->
+  <section class="page page-light" id="page-2" data-page="2">
+    <div class="page-inner">
+      <p class="label reveal">01 — THE BEGINNING</p>
+      <h2 class="page-title reveal">TO MY SPECIAL GIRL</h2>
+      <p class="page-kicker reveal">I LOVE YOU AND HERE'S SOMETHING SPECIAL MADE FOR YOU</p>
+
+      <div class="polaroid polaroid-lg reveal-photo" style="--tilt:-3deg">
+        <div class="tape"></div>
+        <img src="photo01.jpg" alt="A favourite photo of her" />
+        <p class="polaroid-caption handwritten">the way you smile at the little things</p>
+      </div>
+
+      <!-- EDIT: replace the paragraph below with your opening message -->
+      <div class="message-block reveal">
+        <p class="message-text">
+          Made this specially for you my dearest love, I hope you like it.❤️😘
+        </p>
+      </div>
+
+      <p class="scroll-hint">Keep going ↓</p>
+    </div>
+  </section>
+
+  <!-- ============================================================ -->
+  <!-- PAGE 03 — LITTLE MOMENTS -->
+  <!-- ============================================================ -->
+  <section class="page page-cream" id="page-3" data-page="3">
+    <div class="page-inner page-inner-wide">
+      <p class="label reveal">02 — LITTLE MOMENTS</p>
+      <h2 class="page-title reveal">MOMENTS WITH YOU&hellip;&hellip;IS ALL SO SPECIAL</h2>
+
+      <div class="scrapbook" id="scrapbook">
+        <button class="scrap-photo sp1" data-tilt="-6" type="button">
+          <img src="photo03.jpg" alt="A moment together" />
+          <span class="scrap-caption handwritten">just us</span>
+        </button>
+        <button class="scrap-photo sp2" data-tilt="4" type="button">
+          <img src="photo04.jpg" alt="A moment together" />
+          <span class="scrap-caption handwritten">that day</span>
+        </button>
+        <button class="scrap-photo sp3" data-tilt="-3" type="button">
+          <img src="photo06.jpg" alt="A moment together" />
+          <span class="scrap-caption handwritten">forever a favourite</span>
+        </button>
+        <button class="scrap-photo sp4" data-tilt="5" type="button">
+          <img src="photo07.jpg" alt="A moment together" />
+          <span class="scrap-caption handwritten">smiling for no reason</span>
+        </button>
+        <button class="scrap-photo sp5" data-tilt="-5" type="button">
+          <img src="photo09.jpg" alt="A moment together" />
+          <span class="scrap-caption handwritten">holding on to this</span>
+        </button>
+        <button class="scrap-photo sp6" data-tilt="3" type="button">
+          <img src="photo10.jpg" alt="A moment together" />
+          <span class="scrap-caption handwritten">quiet little moment</span>
+        </button>
+        <button class="scrap-photo sp7" data-tilt="-2" type="button">
+          <img src="photo05.jpg" alt="A moment together" />
+          <span class="scrap-caption handwritten">above the clouds</span>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================ -->
+  <!-- PAGE 04 — THINGS I LOVE ABOUT YOU -->
+  <!-- ============================================================ -->
+  <section class="page page-blush" id="page-4" data-page="4">
+    <div class="page-inner">
+      <p class="label reveal">03 — THINGS I LOVE ABOUT YOU</p>
+      <h2 class="page-title reveal">THERE ARE SO MANY THINGS I LOVE ABOUT YOU&hellip;</h2>
+
+      <div class="love-list">
+        <div class="love-item love-fade">
+          <span class="doodle">✦</span>
+          <p class="love-text">YOUR SMILE</p>
+        </div>
+        <div class="love-item love-slide">
+          <span class="doodle">✧</span>
+          <p class="love-text">YOUR EYES</p>
+        </div>
+        <div class="love-item love-scale">
+          <p class="love-connector handwritten">and last but not the least&hellip;</p>
+        </div>
+        <div class="love-item love-handwrite">
+          <span class="doodle">❀</span>
+          <p class="love-text love-text-big">YOUR BEAUTIFUL HEART</p>
+        </div>
+      </div>
+
+      <div class="love-photo reveal-photo" style="--tilt:2deg">
+        <img src="photo08.jpg" alt="A close photo of her" />
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================ -->
+  <!-- PAGE 05 — THE SURPRISE -->
+  <!-- ============================================================ -->
+  <section class="page page-dark" id="page-5" data-page="5">
+    <div class="page-inner">
+      <p class="surprise-lead reveal">Okay&hellip;</p>
+      <p class="surprise-lead surprise-lead-2 reveal">one more thing.</p>
+
+      <button class="envelope" id="envelope" aria-label="Open the letter" type="button">
+        <div class="envelope-back"></div>
+        <div class="envelope-letter">
+          <p class="envelope-message" id="envelope-message">HAPPY BIRTHDAY MY LOVE.</p>
+        </div>
+        <div class="envelope-flap"></div>
+        <div class="envelope-front"></div>
+        <span class="envelope-label handwritten">Open this&hellip;</span>
+      </button>
+
+      <div class="envelope-particles" id="envelope-particles" aria-hidden="true"></div>
+
+      <div class="after-open" id="after-open">
+        <p class="after-open-text">There's something more&hellip;</p>
+        <button class="btn btn-ghost" id="continue-btn">
+          <span>Continue</span><span class="arrow">→</span>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================ -->
+  <!-- PAGE 06 — THE FINAL BIRTHDAY LETTER -->
+  <!-- ============================================================ -->
+  <section class="page page-final" id="page-6" data-page="6">
+    <div class="page-inner">
+      <div class="final-photo reveal-photo">
+        <img src="photo02.jpg" alt="A meaningful photo together" />
+      </div>
+
+      <h2 class="final-title reveal">TO MY DEAREST DARLING AND MY SWEET BABY</h2>
+
+      <p class="final-letter reveal">
+        WISHING YOU THE HAPPIEST BIRTHDAY AND BLESSING TO MY BABY. YOU COMING TO MY
+        LIFE IS NOT JUST A COINCIDENCE BUT A BLESSING THAT WALK IN MY LIFE AND TO GOD
+        IM THANKFULL. I HOPE WE KEEP ON GROWING TOGETHER LIKE THIS UNTIL WE GROW OLD.
+        I LOVE YOU
+      </p>
+
+      <div class="final-reveal" id="final-reveal">
+        <p class="final-headline">Happy Birthday Baby</p>
+        <p class="final-sign handwritten">With all my love,</p>
+
+        <button class="btn btn-ghost btn-small" id="hidden-btn" type="button">One last thing&hellip;</button>
+
+        <div class="hidden-message" id="hidden-message">
+          <!-- EDIT: put your final hidden message inside this paragraph -->
+          <p id="final-hidden-text">Today is all about you, and I just want you to know how grateful I am to have you in my life.You’ve become such an important part of my world, and even when distance keeps us apart, my heart always feels right next to you. I hope this new year of your life brings you happiness, peace, success, and all the things you’ve been wishing for. I’ll always be here to support you, believe in you, and stand beside you through everything.
+I may not be able to celebrate your birthday exactly the way I want to today, but I promise we’ll have our own moments, our own memories, and someday we won’t have to celebrate from far away. Keep smiling, keep chasing your dreams, and never forget how loved you are. 
+Happy Birthday, baby. ❤️I love you, today and every day.🫶
+</p>
+        </div>
+      </div>
+
+      <div class="final-particles" id="final-particles" aria-hidden="true"></div>
+    </div>
+  </section>
+
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
